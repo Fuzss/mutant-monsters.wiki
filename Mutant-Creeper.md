@@ -8,7 +8,7 @@
       </div>
       <table>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Health" target="_blank" rel="noopener noreferrer">Health points</a></strong></td>
+          <td><strong><a href="https://minecraft.wiki/w/Health">Health points</a></strong></td>
           <td>120 (<img width="12" src="https://github.com/Fuzss/mutantmonsters/assets/28218241/a3d94318-7332-49e8-be7b-b524afb14182"> × 60)</td>
         </tr>
         <tr>
@@ -16,24 +16,24 @@
           <td>Hostile</td>
         </tr>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Mob_type" target="_blank" rel="noopener noreferrer">Mob type</a></strong></td>
-          <td><a href="https://minecraft.wiki/w/Monster" target="_blank" rel="noopener noreferrer">Monster</a></td>
+          <td><strong><a href="https://minecraft.wiki/w/Mob_type">Mob type</a></strong></td>
+          <td><a href="https://minecraft.wiki/w/Monster">Monster</a></td>
         </tr>
         <tr>
           <td><strong>Attack Strength</strong></td>
           <td>Easy: 3.5 (<img width="12" src="https://github.com/Fuzss/mutantmonsters/assets/28218241/a3d94318-7332-49e8-be7b-b524afb14182"> × 1.75)<br>Normal: 5 (<img width="12" src="https://github.com/Fuzss/mutantmonsters/assets/28218241/a3d94318-7332-49e8-be7b-b524afb14182"><img width="12" src="https://github.com/Fuzss/mutantmonsters/assets/28218241/a3d94318-7332-49e8-be7b-b524afb14182"><img width="12" src="https://github.com/Fuzss/mutantmonsters/assets/28218241/28027feb-6c4c-437e-ac3c-fc6ec09f7937">)<br>Hard: 7.5 (<img width="12" src="https://github.com/Fuzss/mutantmonsters/assets/28218241/a3d94318-7332-49e8-be7b-b524afb14182"> × 3.75)</td>
         </tr>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Hitbox" target="_blank" rel="noopener noreferrer">Hitbox size</a></strong></td>
+          <td><strong><a href="https://minecraft.wiki/w/Hitbox">Hitbox size</a></strong></td>
           <td>Height: 2.8 blocks<br>Width: 1.99 blocks</td>
         </tr>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Attribute" target="_blank" rel="noopener noreferrer">Attributes</a></strong></td>
-          <td><a href="https://minecraft.wiki/w/Attribute#movement_speed" target="_blank" rel="noopener noreferrer">Movement speed</a>: 0.26<br><a href="https://minecraft.wiki/w/Attribute#knockback_resistance" target="_blank" rel="noopener noreferrer">Knockback resistance</a>: 100%</td>
+          <td><strong><a href="https://minecraft.wiki/w/Attribute">Attributes</a></strong></td>
+          <td><a href="https://minecraft.wiki/w/Attribute#movement_speed">Movement speed</a>: 0.26<br><a href="https://minecraft.wiki/w/Attribute#knockback_resistance">Knockback resistance</a>: 100%</td>
         </tr>
         <tr>
-          <td><strong><a href="https://minecraft.wiki/w/Mob_spawning" target="_blank" rel="noopener noreferrer">Spawn</a></strong></td>
-          <td>At light level of 0.<br>Throwing <a href="https://github.com/Fuzss/mutantmonsters/wiki/Chemical-X">Chemical X</a> at a <a href="https://minecraft.wiki/w/Creeper" target="_blank" rel="noopener noreferrer">Creeper</a>.</td>
+          <td><strong><a href="https://minecraft.wiki/w/Mob_spawning">Spawn</a></strong></td>
+          <td>At light level of 0.<br>Throwing <a href="https://github.com/Fuzss/mutantmonsters/wiki/Chemical-X">Chemical X</a> at a <a href="https://minecraft.wiki/w/Creeper">Creeper</a>.</td>
         </tr>
       </table>
     </td>
